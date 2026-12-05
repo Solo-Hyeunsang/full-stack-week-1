@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>StudyHub | Student Learning Resource Platform</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Header with branding and navigation menu -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#overview" class="brand">StudyHub</a>
+      <nav aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="#overview">Overview</a></li>
+          <li><a href="#resources">Resources</a></li>
+          <li><a href="#media">Multimedia</a></li>
+          <li><a href="#announcements">Updates</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- CSS Grid page layout: Main Content + Sidebar -->
+  <div class="container page-layout">
+    <main>
+
+      <!-- Section 1: Overview & Figure -->
+      <section id="overview" class="card-box">
+        <h1>CS Student Learning Platform</h1>
+        <p class="lead">
+          A minimal hub for second-year Computer Science notes, lab guides, and multimedia tutorials.
+        </p>
+
+        <figure>
+          <img src="assets/study-workspace.svg" alt="Illustration of a clean digital study workspace with three module cards">
+          <figcaption>Figure 1: Organized weekly study workspace for 5CS045 Full Stack Web Development.</figcaption>
+        </figure>
+      </section>
+
+      <!-- Section 2: Learning Resources (CSS Grid + Spanning Featured Card) -->
+      <section id="resources" class="card-box">
+        <h2>Core Module Resources</h2>
+        <p>Browse curated materials by subject. Each guide includes quick reading lists and external references.</p>
+
+        <div class="resource-grid">
+          <article class="resource-card featured">
+            <h3>5CS045: Full Stack Web Development (Featured)</h3>
+            <p>
+              Build semantic HTML5 pages, responsive layouts with Flexbox and CSS Grid, and deploy static projects to your student server.
+            </p>
+            <ul class="tag-list">
+              <li>HTML5</li>
+              <li>Flexbox</li>
+              <li>CSS Grid</li>
+              <li>Responsive Design</li>
+            </ul>
+            <a href="https://developer.mozilla.org/en-US/docs/Learn_web_development" target="_blank" rel="noopener">Open MDN Web Guide &rarr;</a>
+          </article>
+
+          <article class="resource-card">
+            <img src="assets/web-notes.svg" alt="Diagram showing HTML structure and CSS layout blocks">
+            <h3>HTML &amp; CSS Cheat Sheet</h3>
+            <p>Quick reference for semantic tags, box model spacing, and media query breakpoints.</p>
+            <a href="https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_grid_layout" target="_blank" rel="noopener">Read Grid Reference &rarr;</a>
+          </article>
+
+          <article class="resource-card">
+            <img src="assets/db-diagram.svg" alt="Entity diagram linking Students and Courses tables">
+            <h3>Database Design Notes</h3>
+            <p>Summary of primary keys, foreign keys, and 1NF–3NF normalization examples for lab prep.</p>
+            <a href="https://www.postgresql.org/docs/current/tutorial.html" target="_blank" rel="noopener">View SQL Tutorial &rarr;</a>
+          </article>
+        </div>
+      </section>
+
+      <!-- Section 3: Multimedia Learning (Video & Audio) -->
+      <section id="media" class="card-box">
+        <h2>Multimedia Study Corner</h2>
+        <p>Review short lecture clips and audio recaps directly in your browser.</p>
+
+        <div class="media-grid">
+          <article class="media-item">
+            <h3>Week 1 Video Walkthrough</h3>
+            <video controls width="640">
+              <source src="assets/lecture-intro.mp4" type="video/mp4">
+              Your browser does not support HTML5 video.
+            </video>
+            <p class="caption">4-second sample lecture slide demonstrating HTML5 video controls.</p>
+          </article>
+
+          <article class="media-item">
+            <h3>Quick Audio Recap</h3>
+            <audio controls>
+              <source src="assets/study-audio.mp3" type="audio/mpeg">
+              Your browser does not support HTML5 audio.
+            </audio>
+            <p class="caption">Short audio check clip for listening on mobile or desktop.</p>
+          </article>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Sidebar: Secondary Academic Info -->
+    <aside id="announcements" class="sidebar">
+      <section class="card-box">
+        <h2>Announcements</h2>
+        <ul class="simple-list">
+          <li><strong>Week 1 Lab:</strong> Deploy static site to BIC server via SCP.</li>
+          <li><strong>Study Group:</strong> Friday 2:00 PM in Lab 3.</li>
+          <li><strong>Tip:</strong> Test layouts on mobile, tablet, and desktop widths.</li>
+        </ul>
+      </section>
+
+      <section class="card-box">
+        <h2>Weekly Study Checklist</h2>
+        <ol class="simple-list">
+          <li>Write semantic HTML structure</li>
+          <li>Style navigation with Flexbox</li>
+          <li>Build card layout with CSS Grid</li>
+          <li>Add media queries &amp; deploy</li>
+        </ol>
+      </section>
+
+      <section class="card-box">
+        <h2>Helpful Links</h2>
+        <ul class="simple-list">
+          <li><a href="https://www.w3schools.com/html/default.asp" target="_blank" rel="noopener">W3Schools HTML Tutorial</a></li>
+          <li><a href="https://www.w3schools.com/css/css3_flexbox.asp" target="_blank" rel="noopener">W3Schools Flexbox Guide</a></li>
+          <li><a href="https://www.w3schools.com/css/css_grid.asp" target="_blank" rel="noopener">W3Schools CSS Grid Guide</a></li>
+        </ul>
+      </section>
+    </aside>
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a href="#overview">Back to top &uarr;</a>
+    </div>
+  </footer>
+
+</body>
+</html>
