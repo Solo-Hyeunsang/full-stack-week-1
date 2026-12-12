@@ -1,0 +1,88 @@
+﻿5CS045 | Full Stack Web Development                                                                   
+ 
+
+
+ 
+Week 1 Workshop
+
+
+Project: Student Learning Resource Platform
+Design and develop a responsive Student Learning Resource Platform using HTML and CSS only.
+The purpose of the platform is to provide students with access to learning materials, educational resources, multimedia content, and other useful academic information.
+You are free to decide the platform name, content, categories, layout, colors, images, and overall design. However, your website must meet the following requirements.
+
+
+Requirements:
+1. Website Structure
+Create a complete and well-organized webpage containing:
+* A header with website branding
+* A navigation menu
+* A main content area with multiple learning-related sections
+* A sidebar or secondary information area
+* A footer
+Use appropriate semantic HTML elements where relevant, including:
+header, nav, main, section, article, aside, footer, figure, and fig caption.
+2. Content and Navigation
+Your website should contain meaningful learning-related content. This may include resources, courses, modules, study materials, tutorials, announcements, or other academic information.
+Include:
+* Navigation links to different sections of the webpage
+* Headings and paragraphs
+* Lists where appropriate
+* Links for navigation or additional resources
+* Multiple content sections related to the learning platform
+The content and organization are your own design decisions.
+
+
+3. Images and Multimedia
+Your website must demonstrate the use of multimedia elements. Include:
+* Multiple relevant images with meaningful alt text
+*  At least one <figure> and <figcaption>
+*  At least one HTML5 <video> element with controls
+* At least one HTML5 <audio> element with controls
+All media should be relevant and appropriately placed within the website.
+
+
+4. CSS Layout
+Use both Flexbox and CSS Grid to organize different parts of the website.
+Flexbox
+Use Flexbox in appropriate areas such as navigation, content sections, or groups of cards. Demonstrate relevant properties including:
+*  flex-direction
+* justify-content
+* align-items
+* gap
+* flex-wrap
+
+
+5. CSS Grid
+Use CSS Grid for at least one major layout, such as a resource listing, card section, main content and sidebar layout, or footer. Demonstrate properties such as:
+* grid-template-columns
+*  gap
+* Grid item placement or spanning where appropriate
+
+
+6. Responsive Design
+Your website must adapt to different screen sizes.
+Test and design your website for:
+*  Mobile
+* Tablet
+* Desktop
+Use CSS media queries to adjust layouts where necessary. This may include changing navigation arrangements, stacking content, changing grid columns, repositioning the sidebar, or adjusting spacing and image sizes.
+
+
+7. Styling and Presentation
+Use CSS to create a visually organized and readable website.
+Consider appropriate use of:
+* Colors and backgrounds
+* Typography
+*  Margins and padding
+* Borders and spacing
+* Image sizing
+* Hover effects
+*  Responsive layouts
+The final website should have a clear structure and provide good user experience.
+
+
+7. Deploy Your Final Website
+Your Student Learning Resource Platform is the final product of this workshop. After completing and testing your website locally, you must deploy it to your BIC student server. Go to this workshop project folder in your laptop and run this command:
+scp -P 50222 -r . <your_username>@fullstack.bicnepal.edu.np:~/workshops/week1/
+Or Follow the Student Guide.
